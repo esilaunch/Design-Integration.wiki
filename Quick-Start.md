@@ -9,7 +9,7 @@ Add the following snippets above the closing `</body>` tag. Replace the data-ten
 
 `<script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="tenantId"></script>`
 
-### Include the Commerce7 `<div>` tags to you to your page.
+## Include the Commerce7 `<div>` tags to you to your page.
 Main content (such as the product list, drilldown, checkout, cart)
 `<div id="c7-content"></div>`
 Login/Logout at the top of the page. (Will output "Hello Andrew | Logout") for a logged in user.
